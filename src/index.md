@@ -64,8 +64,9 @@ for us. Conversation, sharing, innovation, and building software tools.
 
 ## What We Do
 
-Create a human-centric home for Python developers. Conversation, sharing, innovation,
-and building software tools — AI Our Way, trusted from us, for us.
+We're on a mission to build a local-first, open-everything Python coding assistant which will run on everyday laptops.
+Right now, we're creating datasets, training models, enhancing our harness, and preparing benchmarks to teach compact
+agentic models about modern Python.
 
 <div class="satyrn-status__grid" markdown>
 
