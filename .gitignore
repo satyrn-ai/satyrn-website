@@ -235,3 +235,5 @@ __marimo__/
 .agents/skills
 .junie
 skills-lock.json
+# Local git worktrees
+.worktrees/
