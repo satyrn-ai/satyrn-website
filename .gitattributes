@@ -1,0 +1,3 @@
+# Text files are stored with LF and checked out with LF, so a document does not
+# change line endings when a contributor clones on another platform.
+* text=auto eol=lf

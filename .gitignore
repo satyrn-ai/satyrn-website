@@ -232,7 +232,12 @@ __marimo__/
 .playwright-mcp/
 .playwright-cli
 
-.agents/skills
+# Agent scratch directories, kept local.
+.agents/*
+!/.agents/skills/
+# The project skill is repository content: AGENTS.md requires an agent to load it, so a
+# contributor cannot use it unless the clone carries it.
+!.agents/skills/**
 .junie
 skills-lock.json
 # Local git worktrees
